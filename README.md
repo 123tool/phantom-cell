@@ -5,7 +5,7 @@ _Authorized for cybersecurity education, internal security training, and red tea
 
 ---
 
-## 📡 Platform Overview
+## Platform Overview
 
 PHANTOM CELL is a **classified-grade red team operations interface** built for realistic threat visualization and tactical simulation. Designed with a military-inspired aesthetic, it replicates the experience of a high‑end cyber operations center directly inside the browser.
 
@@ -16,7 +16,7 @@ Every module – from the live tactical terminal to the animated network topolog
 
 ---
 
-## 🎯 Core Simulation Modules
+## Core Simulation Modules
 
 | Module | Description |
 |--------|-------------|
@@ -33,7 +33,7 @@ All modules work **client‑side** with no backend required – instant deployme
 
 ---
 
-## 🧠 Command Reference (Tactical Terminal)
+## Command Reference (Tactical Terminal)
 
 | Command | Function | Example |
 |---------|----------|---------|
@@ -55,7 +55,7 @@ All modules work **client‑side** with no backend required – instant deployme
 
 ---
 
-## 🖥️ Tech Stack
+## Tech Stack
 
 | Layer | Technology |
 |-------|------------|
